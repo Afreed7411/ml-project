@@ -55,7 +55,7 @@ if st.button("Predict Placement"):
 
     try:
         response = requests.post(
-            "http://127.0.0.1:8000/predict",
+            "http://model-api:8000/predict",
             json=student_data,
             timeout=10
         )
