@@ -26,6 +26,11 @@ def home():
     return {"message": "Student Placement Prediction API is running"}
 
 
+@app.get("/health")
+def health():
+    return {"status": "healthy"}
+
+
 @app.post("/predict")
 def predict(student: Student):
 
